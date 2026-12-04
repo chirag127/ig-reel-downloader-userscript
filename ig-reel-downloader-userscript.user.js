@@ -8,9 +8,9 @@
 // @match        https://www.instagram.com/*
 // @icon         https://www.instagram.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/ig-reel-downloader-userscript
-// @supportURL   https://github.com/chirag127/ig-reel-downloader-userscript/issues
-// @downloadURL  https://github.com/chirag127/ig-reel-downloader-userscript/raw/main/ig-reel-downloader-userscript.user.js
-// @updateURL    https://github.com/chirag127/ig-reel-downloader-userscript/raw/main/ig-reel-downloader-userscript.user.js
+// @supportURL  https://github.com/chirag127/ig-reel-downloader-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle

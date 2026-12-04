@@ -1,8 +1,10 @@
+> Maintained in [chirag127/ig-reel-downloader-userscript](https://github.com/chirag127/ig-reel-downloader-userscript). [Install](https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # Instagram: Reel & Post Downloader
 
 Lists every media file in the **current reel or post** — image and video, with resolution — and lets you copy or download each one, plus a sidecar JSON carrying the caption and author.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). One repo, one script.
+> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
 
 ## ✨ What it does
 
@@ -17,7 +19,7 @@ Lists every media file in the **current reel or post** — image and video, with
 
 Read the [userscript install guide](https://github.com/chirag127/userscript-install-guide) once, then:
 
-**[Install ig-reel-downloader-userscript.user.js](https://github.com/chirag127/ig-reel-downloader-userscript/raw/main/ig-reel-downloader-userscript.user.js)**
+**[Install ig-reel-downloader.user.js](https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js)**
 
 ## 🕹️ Usage
 
@@ -40,22 +42,8 @@ Read-only. No likes, saves or follows are created. Downloading does not notify t
 
 ## 🧠 Docs
 
-Endpoint notes and rules: [AGENTS.md](AGENTS.md). Knowledge bundle: [okf/index.md](../../../../../docs/okf/index.md).
+See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/ig-reel-downloader-userscript.md`](../../../../../docs/okf/scripts/ig-reel-downloader-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.
