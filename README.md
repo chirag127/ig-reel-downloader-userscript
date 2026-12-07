@@ -13,7 +13,7 @@ Lists every media file in the **current reel or post** — image and video, with
 - 🖼️ Calls `/api/v1/media/<id>/info/` and lists **all** carousel items with type and pixel size.
 - 📋 Copy one URL, copy all URLs, or copy the full sidecar JSON.
 - ⬇️ Download a single file or the whole set; the JSON is written next to the files.
-- 🖤 Draggable, resizable, collapsible panel; `Alt+Shift+D` downloads everything.
+- 🖤 Draggable, resizable, collapsible panel; `Alt+D` (also `Alt+Shift+D`) downloads everything; `Esc` hides the panel.
 
 ## 📦 Install
 
@@ -39,6 +39,27 @@ Read the [userscript install guide](https://github.com/chirag127/userscript-inst
 ## 🚨 Risk note
 
 Read-only. No likes, saves or follows are created. Downloading does not notify the author. Respect the author's rights when republishing.
+
+## Test
+
+There is no test suite or package manifest. Check syntax offline:
+
+```bash
+node --check ig-reel-downloader.user.js
+```
+
+Healthy output is empty with exit code 0. Live checks with `sctl` are in [AGENTS.md](AGENTS.md).
+
+## Configuration
+
+No settings. Constants at the top of the script: `APP_ID` (the `x-ig-app-id` header) and `B64` (shortcode alphabet). `@grant none`, `@run-at document-idle`, matches `https://www.instagram.com/*`.
+
+## Project layout
+
+- `ig-reel-downloader.user.js` - the userscript (install target).
+- `ig-reel-downloader-userscript.user.js` - byte-identical copy under the older name.
+- `AGENTS.md` - agent guidance and endpoint notes.
+- `okf/` - knowledge bundle ([index](okf/index.md)).
 
 ## 🧠 Docs
 
