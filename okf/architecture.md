@@ -28,4 +28,4 @@ One IIFE in `ig-reel-downloader.user.js`. No dependencies, `@grant none`.
 - `#igrd-panel` fixed bottom-right, draggable header, collapse button, hide button. `#igrd-chip` restores it.
 - A MutationObserver re-attaches the panel if the SPA removes it.
 - Keys (skipped while typing): `Esc` hides, `Alt+D` downloads all.
-- Gotcha: the meta line has class `igrd-meta`, not an id, so `#igrd-meta` in the AGENTS.md sctl example matches nothing; use `.igrd-meta`.
+- Gotcha: the meta line has class `igrd-meta`, not an id; select it with `.igrd-meta`, never `#igrd-meta`.

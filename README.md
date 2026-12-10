@@ -4,7 +4,7 @@
 
 Lists every media file in the **current reel or post** — image and video, with resolution — and lets you copy or download each one, plus a sidecar JSON carrying the caption and author.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
+> Part of the [userscripts collection](https://github.com/chirag127/userscripts). This repository is the source of truth; the collection includes it as a submodule.
 
 ## ✨ What it does
 
@@ -57,13 +57,12 @@ No settings. Constants at the top of the script: `APP_ID` (the `x-ig-app-id` hea
 ## Project layout
 
 - `ig-reel-downloader.user.js` - the userscript (install target).
-- `ig-reel-downloader-userscript.user.js` - byte-identical copy under the older name.
 - `AGENTS.md` - agent guidance and endpoint notes.
 - `okf/` - knowledge bundle ([index](okf/index.md)).
 
 ## 🧠 Docs
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 

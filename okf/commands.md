@@ -15,14 +15,6 @@ node --check ig-reel-downloader.user.js
 
 Healthy: no output, exit 0.
 
-## Copies in sync (verified 2026-12-07)
-
-```bash
-cmp ig-reel-downloader.user.js ig-reel-downloader-userscript.user.js
-```
-
-Healthy: no output, exit 0.
-
 ## Live check with sctl (not run; needs a browser session)
 
 ```bash

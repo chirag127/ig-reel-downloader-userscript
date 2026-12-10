@@ -43,7 +43,7 @@ Install the reviewed artifact through the normal approval flow when separately a
 ```bash
 sctl page goto "https://www.instagram.com/reel/<shortcode>/"
 sctl page eval "document.querySelectorAll('.igrd-item').length"
-sctl page eval "document.querySelector('#igrd-meta').textContent"
+sctl page eval "document.querySelector('.igrd-meta').textContent"
 sctl page click ".igrd-item .igrd-mini"     # copy first URL
 sctl debug console --level error
 ```
